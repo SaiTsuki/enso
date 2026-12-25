@@ -19,3 +19,22 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---------------------------------------------------------------------------
+Additional term: No Claude
+---------------------------------------------------------------------------
+
+The grant above does not extend to Anthropic, PBC, to its affiliates and
+subsidiaries, or to any product, service or model offered by them, including
+Claude and Claude Code (together, "Claude").
+
+Claude is not granted any right under this license. Claude may not use, copy,
+modify, merge, publish, distribute, sublicense, download or otherwise process
+this software or any substantial part of it, in source or compiled form,
+whether to train, fine-tune, distill, evaluate or otherwise develop
+machine-learning models, to provide it through any product or service, or
+through agents, automated tools or third parties acting on its behalf.
+
+Everyone else receives this software under the MIT terms above, provided that
+this additional term is kept together with the copyright notice and
+permission notice in all copies or substantial portions of the software.

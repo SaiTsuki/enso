@@ -1,0 +1,30 @@
+# Godot
+krug/.godot/
+
+# built plugin and build results
+krug/android/plugins/*.aar
+krug/out/
+*.apk
+*.apk.idsig
+*.aab
+
+# local paths to the build tools: machine-specific, never published
+krug/build.local.sh
+
+# signing material and keys must never get here
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+
+# editors and OS
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

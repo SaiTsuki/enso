@@ -1,0 +1,4 @@
+[config]
+name="KrugAudio"
+binary_type="local"
+binary="res://android/plugins/krugaudio.aar"

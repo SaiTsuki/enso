@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ru.streaming.krug">
+
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application>
+        <service
+            android:name="ru.streaming.krug.KrugAudioService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <!-- Движок ищет плагины по этому полю: имя = то, что вернул getPluginName(). -->
+        <meta-data
+            android:name="org.godotengine.plugin.v1.KrugAudio"
+            android:value="ru.streaming.krug.KrugAudioPlugin" />
+    </application>
+
+</manifest>
