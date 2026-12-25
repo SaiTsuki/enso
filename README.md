@@ -197,7 +197,8 @@ Requirements:
 - **JDK 17 or newer** (Godot's Java classes are compiled for 17).
 - **Android SDK** with `build-tools` (`aapt2`, `zipalign`, `d8`, `apksigner`)
   and a platform (`android.jar`). Godot 4.8's exporter insists on the SDK
-  package versions it expects, even for the prebuilt APK template.
+  package versions it expects (`build-tools/36.1.0`, `platforms/android-36`),
+  even for the prebuilt APK template.
 - `python3` for the APK step.
 - At run time on desktop: `ffmpeg` (Opus conversion, camera capture) and
   `zbarimg` from **zbar** (QR scanning).
