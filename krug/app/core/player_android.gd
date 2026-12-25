@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends Node
 ## Плеер телефона: звук ведёт системный сервис, очередь не останавливается в фоне.
 ## Главное окно движка в фоне спит, поэтому очередь и переходы живут в сервисе.

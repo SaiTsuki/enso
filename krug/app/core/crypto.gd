@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends RefCounted
 ## Шифрование канала: AES-256-CBC и HMAC-SHA256 средствами движка, без библиотек.
 

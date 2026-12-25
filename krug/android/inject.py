@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """Встраивает в APK плагин «Круга» без Gradle: классы отдельным dex, сервис в манифест, подпись.
 
 Экспортёр Godot без Gradle игнорирует Android-плагины. Здесь манифест читается средствами

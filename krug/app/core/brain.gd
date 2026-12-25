@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends RefCounted
 ## Крошечная нейросеть диджея: x → tanh(H) → логит.
 ## Вход x собирает dj.gd: хэшевые признаки трека + контекст + эмбеддинг трека.

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends RefCounted
 ## Прямая привязка к «Музыкальным итогам» — отчёту по общей истории запусков.
 ## Историю ведёт лончер из папки библиотеки («Музыкальные итоги.desktop», строка Exec).

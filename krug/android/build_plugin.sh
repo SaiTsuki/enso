@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # Собирает Android-плагин воспроизведения «Круга» в AAR установленными средствами:
 # javac, android.jar из Android SDK и классы Godot из шаблона экспорта. Без Gradle и без скачиваний.
 # Инструменты и их настройка — в build_env.sh в корне проекта.

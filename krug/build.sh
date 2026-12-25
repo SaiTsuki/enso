@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # Сборка «Круга»: APK для Android (arm64) и бинарник для Linux.
 # Без Gradle и без скачиваний: нужны редактор Godot с шаблонами экспорта, JDK и Android SDK;
 # плагин фонового звука встраивается в готовый APK скриптом android/inject.py.

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends RefCounted
 ## Починка кракозябр: UTF-8, прочитанный как latin-1 (так часть путей и метаданных
 ## лежит в базе VLC). Правим только тогда, когда байты складываются в корректный UTF-8:

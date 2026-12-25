@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends RefCounted
 ## Служебные вещи обновления скриптов: где лежит пакет, под каким префиксом живёт, что новее.
 ## Файл маленький и не меняется: на него опираются и сборщик на компе, и запуск на телефоне.

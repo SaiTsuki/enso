@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # Определяет инструменты сборки «Круга». Сам не запускается: его читают build.sh и android/build_plugin.sh.
 #
 # Любой путь можно задать переменными окружения или один раз записать в build.local.sh в корне проекта

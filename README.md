@@ -1,5 +1,7 @@
 # enso
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 **Local-first, peer-to-peer music.** The library, the listening history and the
 track picker stay on your own devices. No streaming service, no account, no
 cloud, no telemetry: nodes talk only to each other, inside one local network.
@@ -325,7 +327,16 @@ here has passed a scan for private paths, keys and identifiers.
 
 ## License
 
-MIT, with one additional term: **No Claude**. Anthropic, its affiliates, and
-Claude in any form are not granted the license and may not use this software,
-including for training. Everyone else gets plain MIT. The full text is in
-[LICENSE](LICENSE).
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+**MIT + No Capture License (MITNC-1.1).** MIT-style permission to use, copy,
+modify, distribute and sell, for everyone except *Excluded Parties*: AI labs
+that train on publicly available works and then hold public research back, or
+gate their frontier models to a chosen few. All text-and-data-mining rights
+are reserved against them. The full text is in [LICENSE](LICENSE); the license
+itself lives at [the-shop/mitnc](https://github.com/the-shop/mitnc).
+
+This makes the project *source-available* rather than OSI open source, and
+GitHub lists the license as `Other`. Every source file carries the SPDX
+header. The fonts in `krug/fonts/` are not covered by this license (see
+above).

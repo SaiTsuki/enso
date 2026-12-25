@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends Control
 ## Оболочка: альбомная вёрстка с боковой навигацией и портретная «как в плеерах» —
 ## вкладки снизу, мини-плеер и полный экран «Играет».

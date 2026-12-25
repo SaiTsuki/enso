@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 extends SceneTree
 ## Headless-проверка диджея: без окна и звука, библиотека только читается.
 ## Запуск: KRUG_LIBRARY=... XDG_DATA_HOME=/tmp/... godot --headless --path krug -s res://tests/test_dj.gd
